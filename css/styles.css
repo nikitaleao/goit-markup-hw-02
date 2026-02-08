@@ -91,11 +91,11 @@ address {
 }
 .hero-btn:hover,
 .hero-btn:focus {
-  background: #4d5ae5;
+  background: #404bbf;
 }
 /* #endregion */
 /* #region Features */
-.feautures-caption {
+.features-caption {
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
